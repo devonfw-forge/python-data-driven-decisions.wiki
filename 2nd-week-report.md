@@ -1,1 +1,1 @@
-From last week work, we drew from the database 
+From last week work, we drew from the data joining. Now what we are working on is the definition of the data structure, 
