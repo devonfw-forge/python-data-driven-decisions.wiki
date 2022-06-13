@@ -18,6 +18,6 @@ As we were not experts through Python, we started learning the fundamentals and 
 
 Having in mind that these two observations implied a "problem" for us, we realized that the files (CSVs) available in the webpage Our World in Data were being extracted from other sources, mainly FAO. So, we decided to extract directly the data from there, getting the benefits of having data normalized and unified. We had 68 files that could be related to GDP growth. In each one, the information contained different categories such as country, year, units, value and others (these last ones considered not relevant for our study). Therefore, what we made was joining all the files, organizing data basing on the conditions of same country and year. So, what we got was a table containing the value of each indicator in each year and region. It is important to note that indicators´files were not all same size, some registering more ancient historical values or more in depth data by region than others.
 
-## **SECOND WEEK REPORT: Monday 13th June to Friday 17th June.**
+## **SECOND WEEK: Monday 13th June to Friday 17th June.**
 From last week work, we drew from the data joining. Now what we are working on is the definition of the data structure, 
  
