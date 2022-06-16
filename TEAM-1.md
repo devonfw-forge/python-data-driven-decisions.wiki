@@ -23,9 +23,11 @@ From last week work, we drew from the data joining. Now what we are working on i
  
 ![data modelling drawio](https://user-images.githubusercontent.com/107245420/173363451-8efb06b1-3333-4604-acc5-54adbe706fc2.png)
 
-Despite the fact that we had clear our data structure, the amount of data to be integrated provoked that we changed our strategy. During these days we have implemented in our process spark methodology. After seen the tutorials what we have done is to charge the data thorugh the same way but trough spark languages. To continue, we have developed a loop that allows us to know which inidcators don't follow the standard structure. This structure is which is formed by the columns : Element, Item, Area, Year, Unit and Value. On the other hand, ones which don't contain these ones should be modified manually.
-Then, what has been done consist of read the data of each indicator from main directory and create the structure defined previously. All the data is structured around the area and the year to finally integrate all the values in a similar way.
-Finally, all the standard indicators has been joined in a csv file and this one has been transformed into a parquet format. Moreover, we have done the corresponding partitions to apply parallel work of spark.
+Despite the fact that we had clear our data structure, the amount of data to be integrated provoked that we changed our strategy. During these days we have implemented in our process spark methodology. After seen the tutorials what we have done is to charge the data trough Spark languages. To continue, we have developed a loop that allows us to know which indicators don't follow the standard structure. This structure is which is formed by the columns : 'Element', 'Item', 'Area', 'Year', 'Unit' and 'Value'. On the other hand, indicators which don't contain these ones should be modified manually.
+
+Then, what has been done consist of reading the data of each indicator from the main directory and creating the structure defined previously. All the data is structured around the 'Area' and the 'Year' to integrate all the values in a similar way.
+
+Finally, all the standard indicators has been joined in a csv file and this one has been transformed into a parquet format. Moreover, we have done the corresponding partitions to apply parallel work of Spark.
 
 Another issue we faced has been the oversaturation of data. We have so many indicators in so many countries with historical records all together. So, we have decided that for a more accurate study, we should focus better. With that aim, we made a selection of the countries we were going to study and grouping them by geographical location and economic similarity.
 The groups conformed are:
