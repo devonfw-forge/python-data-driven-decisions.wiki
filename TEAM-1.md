@@ -19,6 +19,19 @@ As we were not experts through Python, we started learning the fundamentals and 
 Having in mind that these two observations implied a "problem" for us, we realized that the files (CSVs) available in the webpage Our World in Data were being extracted from other sources, mainly FAO. So, we decided to extract directly the data from there, getting the benefits of having data normalized and unified. We had 68 files that could be related to GDP growth. In each one, the information contained different categories such as country, year, units, value and others (these last ones considered not relevant for our study). Therefore, what we made was joining all the files, organizing data basing on the conditions of same country and year. So, what we got was a table containing the value of each indicator in each year and region. It is important to note that indicators´files were not all same size, some registering more ancient historical values or more in depth data by region than others.
 
 ## **SECOND WEEK: Monday 13th June to Friday 17th June.**
-From last week work, we drew from the data joining. Now what we are working on is the definition of the data structure, what is extremely important as it is going to be the basis of our statistical study. 
+From last week work, we drew from the data joining. Now what we are working on is the definition of the data structure, what is extremely important as it is going to be the basis of our statistical study. The original data from the database had a structure that we have been changing and reorganizing because we identified it did not follow uniformity, in terms of categories naming, number and content. In the following picture, we provide a visual scheme of the situation:
  
 ![data modelling drawio](https://user-images.githubusercontent.com/107245420/173363451-8efb06b1-3333-4604-acc5-54adbe706fc2.png)
+
+[@Mar, put here the spark explanation and process]
+
+Another issue we faced has been the oversaturation of data. We have so many indicators in so many countries with historical records all together. So, we have decided that for a more accurate study, we should focus better. With that aim, we made a selection of the countries we were going to study and grouping them by geographical location and economic similarity.
+The groups conformed are:
+EEUU+China (2)
+Europe (10): Germany, France, Sweden, UK, Spain, Croatia, Poland, Greece, Austria, Netherlands.
+Persian Gulf (7): Iraq, Qatar, UAE, Saudi Arabia, Azerbaijan, Yemen, Oman.
+North Africa (6): Algeria, Egypt, Libya, Israel, Turkey, Morocco.
+Africa (8): Senegal, South Africa, Liberia, Mozambique, Cameroon, Nigeria, Ghana.
+East Asia (7): Bangladesh, India, Vietnam, Thailand, Indonesia, Philippines, South Korea.
+LATAM (10): Mexico, Brazil, Argentina, Perú, Venezuela, Colombia, Chile, Panama, Costa Rica.
+
