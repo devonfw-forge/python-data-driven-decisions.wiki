@@ -27,7 +27,7 @@ Despite the fact that we had clear our data structure, the amount of data to be 
 
 Then, what has been done consist of reading the data of each indicator from the main directory and creating the structure defined previously. All the data is structured around the 'Area' and the 'Year' to integrate all the values in a similar way.
 
-Finally, all the standard indicators has been joined in a csv file and this one has been transformed into a parquet format. Moreover, we have done the corresponding partitions to apply parallel work of Spark.
+(Finally, all the standard indicators has been joined in a csv file and this one has been transformed into a parquet format. Moreover, we have done the corresponding partitions to apply parallel work of Spark.) Fata ver si conseguimos acabarlo esta semana o lo tenemos que dejar para la próxima. En caso  de hacer las partitions, explicar el razonamiento empleado.
 
 Another issue we faced has been the oversaturation of data. We have so many indicators in so many countries with historical records all together. So, we have decided that for a more accurate study, we should focus better. With that aim, we made a selection of the countries we were going to study and grouping them by geographical location and economic similarity.
 The groups conformed are:
