@@ -38,4 +38,4 @@ North Africa (6): Algeria, Egypt, Libya, Israel, Turkey, Morocco.
 Africa (8): Senegal, South Africa, Liberia, Mozambique, Cameroon, Nigeria, Ghana.
 East Asia (7): Bangladesh, India, Vietnam, Thailand, Indonesia, Philippines, South Korea.
 LATAM (10): Mexico, Brazil, Argentina, Perú, Venezuela, Colombia, Chile, Panama, Costa Rica.
-
+In this way, there are a total of 50 countries to be studied according to the different indicators which will be defined on next steps.
