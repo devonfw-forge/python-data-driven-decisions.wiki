@@ -40,6 +40,6 @@ LATAM (10): Mexico, Brazil, Argentina, Perú, Venezuela, Colombia, Chile, Panama
 In this way, there are a total of 50 countries to be studied according to the different indicators which will be defined on next steps.
 
 The last challenge we have faced is that the data downloaded of FAOSTAT doesn't contain information about all interesting variables. At the beginning of the project we defined a set of indicators to develop the initial hypotheses. These ones were: 
-Literacy, Financing education, Migration, Mobility (Global and local) (People and commerce, International trading, Fertility rate, Healthcare, Employment in agriculture, Renewable energy, Mortality, Outside investment, Land use, Contamination, Alcoholism, Tech adoption, Loneliness and social connections, Working hours, Trust, Optimism and pessimism, Gender inequality, Violence and peacekeeping and Global education. 
+Literacy, Financing education, Migration, Mobility (Global and local as well as People and commerce), International trading, Fertility rate, Healthcare, Employment in agriculture, Renewable energy, Mortality, Outside investment, Land use, Contamination, Alcoholism, Tech adoption, Loneliness and social connections, Working hours, Trust, Optimism and pessimism, Gender inequality, Violence and peacekeeping and Global education. 
 To posse data of all the variables we have introduced new database from The World Bank page. Later, we have worked with both databases and in the next step we will try to export all of them joined.
 
