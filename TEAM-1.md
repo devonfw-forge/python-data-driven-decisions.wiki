@@ -19,8 +19,7 @@ As we were not experts through Python, we started learning the fundamentals and 
 Having in mind that these two observations implied a "problem" for us, we realized that the files (CSVs) available in the webpage Our World in Data were being extracted from other sources, mainly FAO. So, we decided to extract directly the data from there, getting the benefits of having data normalized and unified. We had 68 files that could be related to GDP growth. In each one, the information contained different categories such as country, year, units, value and others (these last ones considered not relevant for our study). Therefore, what we made was joining all the files, organizing data basing on the conditions of same country and year. So, what we got was a table containing the value of each indicator in each year and region. It is important to note that indicators´files were not all same size, some registering more ancient historical values or more in depth data by region than others.
 
 ## **SECOND WEEK: Monday 13th June to Friday 17th June.**
-From last week work, we drew from the data joining. Now what we are working on is the definition of the data structure, what is extremely important as it is going to be the basis of our statistical study. The original data from the database had a structure that we have been changing and reorganizing because we identified it did not follow uniformity, in terms of categories naming, number and content. In the following picture, we provide a visual scheme of the situation:
- 
+From last week work, we drew from the data joining. Now what we are working on is the definition of the data structure, what is extremely important as it is going to be the basis of our statistical study. The original data from the database had a structure that we have been changing and reorganizing because we identified it did not follow uniformity, in terms of categories naming, number and content.  
 
 Despite the fact that we had clear our data structure, the amount of data to be integrated provoked that we changed our strategy. During these days we have implemented in our process spark methodology. After watching the tutorials, what we have done is to charge the data trough Spark languages. To continue, we have developed a loop that allows us to know which indicators don't follow the standard structure. This structure is formed by the columns: 'Element', 'Item', 'Area', 'Year', 'Unit' and 'Value'. On the other hand, indicators which don't contain these ones should be modified manually.
 
@@ -37,9 +36,9 @@ North Africa (6): Algeria, Egypt, Libya, Israel, Turkey, Morocco.
 Africa (8): Senegal, South Africa, Liberia, Mozambique, Cameroon, Nigeria, Ghana.
 East Asia (7): Bangladesh, India, Vietnam, Thailand, Indonesia, Philippines, South Korea.
 LATAM (10): Mexico, Brazil, Argentina, Perú, Venezuela, Colombia, Chile, Panama, Costa Rica.
-In this way, there are a total of 50 countries to be studied according to the different indicators which will be defined on next steps.
+In this way, there is a total of 50 countries to be studied according to the different indicators which will be defined on next steps.
 
-The last challenge we have faced is that the data downloaded of FAOSTAT doesn't contain information about all interesting variables. At the beginning of the project we defined a set of indicators to develop the initial hypotheses. These ones were: 
+The last challenge we have faced is that the data downloaded of FAOSTAT didn't contain information about all interesting variables. At the beginning of the project we defined a set of indicators to develop the initial hypotheses. These ones were: 
 Literacy, Financing education, Migration, Mobility (Global and local as well as People and commerce), International trading, Fertility rate, Healthcare, Employment in agriculture, Renewable energy, Mortality, Outside investment, Land use, Contamination, Alcoholism, Tech adoption, Loneliness and social connections, Working hours, Trust, Optimism and pessimism, Gender inequality, Violence and peacekeeping and Global education. 
 To posse data of all the variables we have introduced a new database from The World Bank page. Later, we have worked with both databases and in the next step we will try to export all of them joined.
 
