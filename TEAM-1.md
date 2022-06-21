@@ -42,3 +42,4 @@ The last challenge we have faced is that the data downloaded of FAOSTAT didn't c
 Literacy, Financing education, Migration, Mobility (Global and local as well as People and commerce), International trading, Fertility rate, Healthcare, Employment in agriculture, Renewable energy, Mortality, Outside investment, Land use, Contamination, Alcoholism, Tech adoption, Loneliness and social connections, Working hours, Trust, Optimism and pessimism, Gender inequality, Violence and peacekeeping and Global education. 
 To posse data of all the variables we have decided to work with a new database from The World Bank page. 
 
+## **THIRD WEEK: Monday 20th June to Friday 24th June.**
