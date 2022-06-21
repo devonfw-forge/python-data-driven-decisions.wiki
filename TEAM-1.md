@@ -43,3 +43,5 @@ Literacy, Financing education, Migration, Mobility (Global and local as well as 
 To posse data of all the variables we have decided to work with a new database from The World Bank page. 
 
 ## **THIRD WEEK: Monday 20th June to Friday 24th June.**
+Once we have selected the final Database from The World Bank page, we have filtered the indicators and its variables to be measured. Then, with this information stored, we have normalized all the csv's, including the principle one, the GDP of the 50 countries selected. 
+The process of Normalization consist of studying if the data follow a normal distribution or if they have outliers which should be omitted or studied in a specific way. Moreover, all the empty values will be removed.
