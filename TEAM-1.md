@@ -48,8 +48,13 @@ Once we have selected the final Database from The World Bank page, we have filte
 
 Then, with this information stored, we have normalized all the csv's, including the principle one, the GDP of the 50 countries selected. 
 The process of Normalization consist of studying if the data follow a normal distribution or if they have outliers which should be omitted or studied in a specific way. So, the five steps which has been followed are:
+
 1-Rename the indicators as an easy way. For example, the indicator -¡Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age) has been renamed as Alcoholism.
+
 2-Divide the whole Database into groups according to the Country Code.
+
 3-Substitute the null values by the mean of each indicator to each country.
+
 4-Detect outliers and remove it. Moreover, we have showed them with graphs to better visualization.
+
 5-Study the normal distribution of each indicator.
