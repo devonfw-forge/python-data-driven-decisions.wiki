@@ -23,7 +23,7 @@ From last week's work, we drew from the data joining. Now what we are working on
 
 Despite the fact that we had clear our data structure, the amount of data to be integrated provoked us to change our strategy. During these days we have implemented our process spark methodology. After watching the tutorials, what we have done is charge the data through Spark languages. To continue, we have developed a loop that allows us to know which indicators don't follow the standard structure. This structure is formed by the columns: 'Element', 'Item', 'Area', 'Year', 'Unit' and 'Value'. On the other hand, indicators that don't contain these ones should be modified manually.
 
-Then, what has been done consists of reading the data of each indicator from the main directory and creating the structure defined previously. All the data is structured around the 'Area' and the 'Year' to integrate all the values in a similar way.
+Then, we have read the data of each indicator from the main directory and created the structure defined previously. All the data is structured around the 'Area' and the 'Year' to integrate all the values in a similar way.
 
 Finally, all the standard indicators should be joined in a CSV file and this one will be transformed into a parquet format. Moreover, we will do the corresponding partitions to apply the parallel work of Spark. During this week we have only done small tests to test the code, so, we will explain this process in detail in the next report.
 
@@ -55,6 +55,4 @@ The process of Normalization consists of studying if the data follow a normal di
 
 3-Substitute the null values by the mean of each indicator to each country.
 
-4-Detect outliers and remove them. Moreover, we have created graphs for better visualization.
-
-5-Study the normal distribution of each indicator.
+4-Detect outliers and remove them, so in the following step we can affirm that are data follows a normal distribution. 
