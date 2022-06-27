@@ -55,4 +55,6 @@ The process of Normalization consists of studying if the data follow a normal di
 
 3-Substitute the null values by the mean of each indicator to each country.
 
-4-Detect outliers and remove them, so in the following step we can affirm that are data follows a normal distribution. 
+4-Detect outliers and remove them, so in the following step, we can affirm that our data follows a normal distribution. 
+
+And at the end of the week, we started to develop a script to check if our data is normalized and the correlation of each country with every variable.
