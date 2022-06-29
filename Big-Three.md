@@ -63,7 +63,9 @@ And at the end of the week, we started to develop a script to check if our data 
 During this week we have focused on the first Demo, so we had to present the work done during these three weeks to our client. 
 In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In the Data Normalization process we have introduced a new step related with the escalation of Data to better visualize data in the future. Thanks that this first spring has been finalized we have could create the final Data Flow representation through Draw.io program:
 
-![image](https://user-images.githubusercontent.com/107245623/176415597-80db979d-0ca1-4eae-be8b-a030915d0f32.png)
+![image](https://user-images.githubusercontent.com/107245623/176416756-386fffaf-70b4-4b54-93a3-92c684625cf0.png)
 
-In this Data Flow we have implemented the 
-Moreover, we have programmed the first code related with the next step; the correlation study. So, we have 
+In this Data Flow we have implemented the Multi-Hop Architecture to structure the data. We have learned about this model from this link: https://databricks.com/blog/2019/08/14/productionizing-machine-learning-with-delta-lake.html.
+
+
+Then, we have programmed the first code related with the next step; the correlation study. So, we have 
