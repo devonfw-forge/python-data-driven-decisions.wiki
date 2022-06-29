@@ -61,5 +61,9 @@ And at the end of the week, we started to develop a script to check if our data 
 
 ## **FOURTH WEEK: Monday 27th June to Friday 1st June.**
 During this week we have focused on the first Demo, so we had to present the work done during these three weeks to our client. 
-In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In the Data Normalization process we have introduced a new step related with the escalation of Data to better visualize data in the future. 
+In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In the Data Normalization process we have introduced a new step related with the escalation of Data to better visualize data in the future. Thanks that this first spring has been finalized we have could create the final Data Flow representation through Draw.io program:
+
+![image](https://user-images.githubusercontent.com/107245623/176415597-80db979d-0ca1-4eae-be8b-a030915d0f32.png)
+
+In this Data Flow we have implemented the 
 Moreover, we have programmed the first code related with the next step; the correlation study. So, we have 
