@@ -60,5 +60,6 @@ The process of Normalization consists of studying if the data follow a normal di
 And at the end of the week, we started to develop a script to check if our data is normalized and the correlation of each country with every variable.
 
 ## **FOURTH WEEK: Monday 27th June to Friday 1st June.**
-During this week we have focused on the first Demo, so we had to present the work during these three weeks to our client. 
-In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In Data Normalized we have introduced a new step related with the escalation of Data to better visualize data in the future.
+During this week we have focused on the first Demo, so we had to present the work done during these three weeks to our client. 
+In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In the Data Normalization process we have introduced a new step related with the escalation of Data to better visualize data in the future. 
+Moreover, we have programmed the first code related with the next step; the correlation study. So, we have 
