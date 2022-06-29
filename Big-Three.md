@@ -58,3 +58,7 @@ The process of Normalization consists of studying if the data follow a normal di
 4-Detect outliers and remove them, so in the following step, we can affirm that our data follows a normal distribution. 
 
 And at the end of the week, we started to develop a script to check if our data is normalized and the correlation of each country with every variable.
+
+## **FOURTH WEEK: Monday 27th June to Friday 1st June.**
+During this week we have focused on the first Demo, so we had to present the work during these three weeks to our client. 
+In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In Data Normalized we have introduced a new step related with the escalation of Data to better visualize data in the future.
