@@ -71,3 +71,9 @@ In this Data Flow we have implemented the Multi-Hop Architecture to structure th
 Then, we have programmed the first code related with the next step; the correlation study. So, what we have done consists of a drawing a serie of graphs that allow us to see the relationship between variables and each variable and the GDP of each country. The graphs used are scatterplot and histograms, as well as, a correlation matrix. The results let see a first approximation of results to guide the next steps.
 
 Finally, for next steps the continuation of the correlation code has been created. This computation show if each indicator follows a normal distribution. In case of it doesn't follow a normal distribution, will be removed. However to these ones which follow it will be computed the correlation taking into account lineal, quadratic and logarithm distributions.
+
+## **FIFTH WEEK: Monday 4th July to Friday 8 July.**
+After the first demo we prioritized our work on improve a set of things according to our client requests. One of the improvements consisted of develop an initial matrix about our hypothesis between GDP of each country and indicators relationship: 
+![image](https://user-images.githubusercontent.com/107245623/177524472-f39e505e-9c0c-4105-82bb-ddafb60afa05.png)
+In addition, we add some assumptions as well as libraries used explanation in our notebook.
+
