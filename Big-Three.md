@@ -74,6 +74,13 @@ Finally, for next steps the continuation of the correlation code has been create
 
 ## **FIFTH WEEK: Monday 4th July to Friday 8 July.**
 After the first demo we prioritized our work on improve a set of things according to our client requests. One of the improvements consisted of develop an initial matrix about our hypothesis between GDP of each country and indicators relationship: 
+
 ![image](https://user-images.githubusercontent.com/107245623/177524472-f39e505e-9c0c-4105-82bb-ddafb60afa05.png)
 In addition, we add some assumptions as well as libraries used explanation in our notebook.
-
+After that we have continued with the correlation study code. From this loop we obtain which variables have a high correlation (>0.8) with GDP of each country and what type of correlation are. We are going to work with 4 types: linear, quadratic, cubic and logarithm.
+Then, based in these computations we have been able to compare actual results with initial hypothesis. 
+The current and next steps consist of reporting a wide study of correlation. The structure we're going to follow is:
+-To check the hypothesis previously defined.
+-Type of correlation.
+-What this correlation implies?
+-Put in context each relationship according to country culture and situation.
