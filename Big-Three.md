@@ -61,7 +61,7 @@ And at the end of the week, we started to develop a script to check if our data 
 
 ## **FOURTH WEEK: Monday 27th June to Friday 1st July.**
 During this week we have focused on the first Demo, so we had to present the work done during these three weeks to our client. 
-In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In the Data Normalization process we have introduced a new step related with the escalation of Data to better visualize it in the future. Thanks that this first sprint has been finalized we have could create the final Data Flow representation through Draw.io program:
+In this point the previous steps, Data Extraction, Data Integration and Data Normalization have been finalized successfully. In the Data Normalization process we have introduced some new steps. Fist one related with the escalation of Data to better visualize it in the future. Second one consists of replacing the null values by the point consecutive of the previous and the later ones though a linear interpolation and backward filling. Thanks that this first sprint has been finalized we have could create the final Data Flow representation through Draw.io program:
 
 ![image](https://user-images.githubusercontent.com/107245623/176416756-386fffaf-70b4-4b54-93a3-92c684625cf0.png)
 
