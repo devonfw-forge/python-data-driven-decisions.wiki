@@ -73,18 +73,18 @@ Then, we have programmed the first code related with the next step; the correlat
 Finally, for next steps the continuation of the correlation code has been created. This computation show if each indicator follows a normal distribution. In case of it doesn't follow a normal distribution, will be removed. However to these ones which follow it will be computed the correlation taking into account lineal, quadratic and logarithm distributions.
 
 ## **FIFTH WEEK: Monday 4th July to Friday 8 July.**
-After the first demo we prioritized our work on improve a set of things according to our client requests. One of the improvements consisted of develop an initial matrix about our hypothesis between GDP of each country and indicators relationship: 
+After the first demo we prioritized our work on improve a set of things according to our client requests. One of the improvements consisted of develop an initial matrix about our hypotheses between GDP of each country and indicators relationship: 
 
 ![image](https://user-images.githubusercontent.com/107245623/177524472-f39e505e-9c0c-4105-82bb-ddafb60afa05.png)
 In addition, we add some assumptions as well as libraries used explanation in our notebook.
 
 After that we have continued with the correlation study code. From this loop we obtain which variables have a high correlation (>0.8) with GDP of each country and what type of correlation are. We are going to work with 4 types: linear, quadratic, cubic and logarithm.
 
-Then, based in these computations we have been able to compare actual results with initial hypothesis. 
+Then, based in these computations we have been able to compare actual results with initial hypotheses. 
 
 The current and next steps consist of reporting a wide study of correlation. The structure we're going to follow is:
 
--To check the hypothesis previously defined.
+-To check the hypotheses previously defined.
 
 -Type of correlation.
 
