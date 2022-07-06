@@ -83,7 +83,11 @@ After that we have continued with the correlation study code. From this loop we 
 Then, based in these computations we have been able to compare actual results with initial hypothesis. 
 
 The current and next steps consist of reporting a wide study of correlation. The structure we're going to follow is:
+
 -To check the hypothesis previously defined.
+
 -Type of correlation.
+
 -What this correlation implies?
+
 -Put in context each relationship according to country culture and situation.
