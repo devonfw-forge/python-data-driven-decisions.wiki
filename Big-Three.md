@@ -95,6 +95,6 @@ The current and next steps consist of reporting a wide study of correlation. The
 ## **SIXTH WEEK: Monday 11th July to Friday 15th July.**
 As we comment the last week, our main goal during this week has been to extract conclusions based on numerical results. In this way we have match the quantitative results with the qualitative ones. Moreover, we have programmed a set of graphs to show the results in a more visual way. 
 
-Then, as we have our second demo on Friday, we prepare all for that. Fist of all we update our Data Flow with the last steps implemented:
+Then, as we have our second demo on Friday, we prepare all for that. The most important step has been to update our Data Flow with the last steps implemented:
 (foto)
 
