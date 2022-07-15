@@ -100,7 +100,7 @@ Then, as we had our second demo on Friday, we prepared all for that. The first s
 
 The detailed explanation of the conclusions has been reported in a [text document](https://capgemini-my.sharepoint.com/:w:/p/alberto_march-ventura-external/EcN5NFnGKJFElFTpFLYZKh8BMlDADKcJ1o8Evu73tic6Yw?e=Cph7Ql), where we have explained in detail the relevant correlation results giving importance to the economic and social context. The sources of information are also provided in each case.
 
-As it was so much information to analyze and research, we have distributed the different blocks (of regions) between the three of us. We predefined a way of reporting the conclusions, so then unifying was a little bit easier. Besides, in terms of working on Github, we split some branches and later we did the corresponding merging and reorgzanization.
+As it was so much information to analyze and research, we have distributed the different blocks (of regions) between the three of us. We predefined a way of reporting the conclusions, so then unifying was a little bit easier. Besides, in terms of working on Github, we split some branches and later we did the corresponding merging and reorganization.
 
 Besides, we also completed the [Excel](https://capgemini-my.sharepoint.com/:x:/p/maria_fernandez-bayarri-external/EQN_A3GZsApHpzpv27_V5tEB6zfd9cUeDNRZPmpivvF3bg?e=veSMSd) (the one we had with the initial hypothesis) and dumped there the real results, so we could compare them.
 
