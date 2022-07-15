@@ -93,12 +93,16 @@ The current and next steps consist of reporting a wide study of correlation. The
 -Put in context each relationship according to country culture and situation.
 
 ## **SIXTH WEEK: Monday 11th July to Friday 15th July.**
-As we comment the last week, our main goal during this week has been to extract conclusions based on numerical results. In this way we have match the quantitative results with the qualitative ones. Moreover, we have programmed a set of graphs to show the results in a more visual way. 
+As we commented the last week, our main goal during this week has been to extract conclusions basing on numerical results. In this way we have matched the quantitative results with the qualitative ones. Moreover, we have programmed a set of graphs to show the results in a more visual way. 
 
-Then, as we have our second demo on Friday, we prepare all for that. The first step has been to update our Data Flow with the last implemented:
+Then, as we had our second demo on Friday, we prepared all for that. The first step was to update our Data Flow with the last processes implemented:
 <img width="846" alt="dataflow demo2" src="https://user-images.githubusercontent.com/107245420/179167224-486487b8-5cca-4554-ab91-7a44707bdae3.PNG">
 
-The detailed explanation of the conclusions has been reported in a [text document](https://capgemini-my.sharepoint.com/:w:/p/alberto_march-ventura-external/EcN5NFnGKJFElFTpFLYZKh8BMlDADKcJ1o8Evu73tic6Yw?e=Cph7Ql), where we have explained in detail the relevant correlation results in an economic and social context. The sources of information are also provided in each case. As it was so much information to analyze and research, we have distributed the different blocks (of regions) between the three of us. We predefined a way of reporting the conclusions, so then unifying was a little bit easier. Besides, we also completed the [Excel](https://capgemini-my.sharepoint.com/:x:/p/maria_fernandez-bayarri-external/EQN_A3GZsApHpzpv27_V5tEB6zfd9cUeDNRZPmpivvF3bg?e=veSMSd) (the one we had with the initial hypothesis) and collected the real results, so we could compare them.
+The detailed explanation of the conclusions has been reported in a [text document](https://capgemini-my.sharepoint.com/:w:/p/alberto_march-ventura-external/EcN5NFnGKJFElFTpFLYZKh8BMlDADKcJ1o8Evu73tic6Yw?e=Cph7Ql), where we have explained in detail the relevant correlation results giving importance to the economic and social context. The sources of information are also provided in each case.
+
+As it was so much information to analyze and research, we have distributed the different blocks (of regions) between the three of us. We predefined a way of reporting the conclusions, so then unifying was a little bit easier.
+
+Besides, we also completed the [Excel](https://capgemini-my.sharepoint.com/:x:/p/maria_fernandez-bayarri-external/EQN_A3GZsApHpzpv27_V5tEB6zfd9cUeDNRZPmpivvF3bg?e=veSMSd) (the one we had with the initial hypothesis) and dumped there the real results, so we could compare them.
 
 Apart from this, we have been working on the visualization of the results. Using widgets from Python has been our first stage with the creation of a "mapamundi" and other graphs. However, we contemplate the use of other tools for next sprint.
 
