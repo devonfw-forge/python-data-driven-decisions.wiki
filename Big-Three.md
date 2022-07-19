@@ -107,3 +107,8 @@ Besides, we also completed the [Excel](https://capgemini-my.sharepoint.com/:x:/p
 Apart from this, we have been working on the visualization of the results. Using widgets from Python has been our first stage with the creation of a "mapamundi" and other graphs. However, we contemplate the use of other tools for next sprint.
 
 At this point, we prepared a presentation for the second demo, that is available [here](https://capgemini-my.sharepoint.com/:p:/p/alberto_march-ventura-external/EcsUB0zeIgZBk7-vtBZfBgsBAJ_JFPtmTAmbdiuzQunp0g?e=MifJzg).
+
+## **SEVENTH WEEK: Monday 18th July to Friday 22th July.**
+After to do our second demo we have noticed that we aren't matching with client expectations. So, during this way we have focused our work in rebuild the work during last weeks.
+Our initial idea has consisted of documenting ourself about new methods of correlation computation. We have informed about Spearmen Correlation, which is very similar to Pearson (what we had done). In this way we are trying to find a pattern that allows us to firmly affirm that there exist a correlation. So, if we obtain same results from different methodologies, we could confirm hypotheses. 
+Moreover, we have implement a new specification. It consists of dividing the whole set of values into time windows to better extract conclusions. 
