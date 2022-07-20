@@ -109,7 +109,7 @@ Apart from this, we have been working on the visualization of the results. Using
 At this point, we prepared a presentation for the second demo, that is available [here](https://capgemini-my.sharepoint.com/:p:/p/alberto_march-ventura-external/EcsUB0zeIgZBk7-vtBZfBgsBAJ_JFPtmTAmbdiuzQunp0g?e=MifJzg).
 
 ## **SEVENTH WEEK: Monday 18th July to Friday 22th July.**
-After to do our second demo we have noticed that we aren't matching with client expectations. Thus, during this week we have focused our work in redirecting the work done during last weeks, trying to tailor with the project scope.
+After doing our second demo we have noticed that we aren't matching with client expectations. Thus, during this week we have focused our work in redirecting the work done during last weeks, trying to tailor with the project scope.
 
 The first thing we have done is to rework the normalization step taking into account new items: 
 
@@ -119,8 +119,8 @@ The first thing we have done is to rework the normalization step taking into acc
 
 - The data which is missed has been replaced by the result obtained of doing interpolation, backward filling and forward filling.
 
-- Another new step consist of scaling values based on the first value (year 0) of each indicator. In this way we are obtaining a value which shows the amount increased of a value based on the initial year. How a year is increasing respect the previous one. The value obtained through this way is a percentage.
+- Another new step consist of scaling values based on the first value (year 0) of each indicator. In this way, we are obtaining a value which shows the amount increased of a value based on the initial year, that is, how a year is increasing respect to the previous one. The value obtained through this way is a percentage.
 
-After this new normalization process, we have worked on correlation study step. First of all, we have documented ourself about new methods of correlation computation. We have learned about Spearmen Correlation, which is very similar to Pearson (tool we had used). In this way we are trying to find a pattern that allows us to firmly affirm that there exist a correlation. So, if we obtain same results from different methodologies, we could start develop hypotheses. 
+After this new normalization process, we have worked on correlation study step. First of all, we have documented ourselves about new methods of correlation computation. We have learned about Spearman Correlation, which is very similar to Pearson (a tool we had used). In this way we are trying to find a pattern that allows us to firmly affirm that there exists a correlation. So, if we obtain same results from different methodologies, we could start developing hypotheses and validate the correlation. 
 
-Moreover, we have implement a new specification. It consists of dividing the whole set of values into time windows to better extract conclusions taking into account the period of time in which the correlation is higher. 
+Moreover, we have implemented a new specification. It consists of dividing the whole set of values into time windows (rolling windows) to better extract conclusions taking into account the period of time in which the correlation is higher. 
