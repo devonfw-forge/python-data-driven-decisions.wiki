@@ -109,11 +109,11 @@ Apart from this, we have been working on the visualization of the results. Using
 At this point, we prepared a presentation for the second demo, that is available [here](https://capgemini-my.sharepoint.com/:p:/p/alberto_march-ventura-external/EcsUB0zeIgZBk7-vtBZfBgsBAJ_JFPtmTAmbdiuzQunp0g?e=MifJzg).
 
 ## **SEVENTH WEEK: Monday 18th July to Friday 22th July.**
-After to do our second demo we have noticed that we aren't matching with client expectations. Thus, during this way we have focused our work in redirecting the work done during last weeks, trying to tailor with the project scope.
+After to do our second demo we have noticed that we aren't matching with client expectations. Thus, during this week we have focused our work in redirecting the work done during last weeks, trying to tailor with the project scope.
 
 The first thing we have done is to rework the normalization step taking into account new items: 
 
-- Remove indicators of each country which haven't missed a 30% of total values, so we have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
+- Removing indicators of each country which haven't showed a 70% or more of total values, so we have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
 
 - As we had done, then we apply the IQR theory to delete outliers.
 
