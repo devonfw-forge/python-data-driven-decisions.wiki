@@ -113,13 +113,13 @@ After to do our second demo we have noticed that we aren't matching with client 
 
 The first thing we have done is to rework the normalization step taking into account new items: 
 
--Remove indicators of each country which haven't missed a 30% of total values, so we have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
+- Remove indicators of each country which haven't missed a 30% of total values, so we have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
 
 - As we had done, then we apply the IQR theory to delete outliers.
 
--The data which is missed has been replaced by the result obtained of doing interpolation, backward filling and forward filling.
+- The data which is missed has been replaced by the result obtained of doing interpolation, backward filling and forward filling.
 
--Another new step consist of scaling values based on the first value (year 0) of each indicator. In this way we are obtaining a value which shows the amount increased of a value based on the initial year. How a year is increasing respect the previous one. The value obtained through this way is a percentage.
+- Another new step consist of scaling values based on the first value (year 0) of each indicator. In this way we are obtaining a value which shows the amount increased of a value based on the initial year. How a year is increasing respect the previous one. The value obtained through this way is a percentage.
 
 After this new normalization process, we have worked on correlation study step. First of all, we have documented ourself about new methods of correlation computation. We have learned about Spearmen Correlation, which is very similar to Pearson (tool we had used). In this way we are trying to find a pattern that allows us to firmly affirm that there exist a correlation. So, if we obtain same results from different methodologies, we could start develop hypotheses. 
 
