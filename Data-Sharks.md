@@ -26,5 +26,26 @@ The second stage involved dealing with outliers. First of all, we had to identif
 
 This second week has been a really big challenge in terms of normalizing the data and structuring code properly, however, we think a huge progress is made and learned a lot of code and what is the best way to work in a team.
 
+#THIRD WEEK: 5 July to 12 July
 
+This week's main focus was to tidy up the code, design useful test cases and rearrange the code so it is more readable and easy to maintain. Also, we started to work with thresholds for the countries and indicators, and we defined a year range first of 1990 to 2020, and later of 2000 to 2020. We then realized that we might need more sources of information, as we cut off a few indicators since there was not enough data available for the scope of our analysis.
 
+During the reestructuring of the code, a few bugs were found that, even though they did not affect the results, they could make the code to fail if the way the methods were used was slightly changed.
+
+Finally, we modified some constants and arguments from the code so it could treat and preprocess any other database we decide to use in the future, with only a few changes needed depending on how different they are.
+
+In summary, we invested a considerable amount of time in making the code more robust, versatile and intuitive to use; all while still filtering what information was useful and which should be gone.
+
+#FOURTH WEEK: 12 July to 19 July
+
+With the code perfectly tuned, we started write the notebook that would separate the countries by regions, while preparing the first batch of charts and tests for the newly formed groups.
+
+We decided to create a .csv file for every region with all the countries it contained, but first, we needed to define which countries were in which region. After searching for different ways of dividing them, we finally downloaded a small .csv from the World Bank that grouped the countries not just by continent, but also applied a more socio-economical criteria.
+
+We also made a few tests with some clustering algorithms so we could group the countries based on more empirical evidence. Even though we managed to obtain satisfactory results, we decided we would postpone the clustering analysis so we could first refine our study methods and have more time to read about the options that clustering algorithms can offer to improved the results.
+
+#FIFTH WEEK: 19 July to 26 July
+
+This week, we started to work with widgets that would provide a more interactive and visual way of representing the information we were obtaining from our study, such as showing the most correlated indicators based on a threshold the user could set of what they consider a significative correlation value.
+
+On the other hand, we coded an aggregation algorithm that allowed us to infer the values of whole regions or even the world, based on a summatory of the absolute indicators and a weighted average for the relative ones. We decided to use the population of each country as the weight for this average, but any other absolute indicator, such as the GDP, can also be used with a simple modification to the code.
