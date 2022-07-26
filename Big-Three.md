@@ -125,4 +125,4 @@ After this new normalization process, we have worked on correlation study step. 
 
 Then, with these indicators will be computed the rolling correlation. This tool allows us to study the tendency of high correlation values, to extract clearer conclusions. https://www.geeksforgeeks.org/how-to-calculate-rolling-correlation-in-python/
 
-On the other hand, another type of correlation will be extracted parallel. This one consist o study the relationship between a variable values of time frame with GDP values of a different time frame. We consider that it in an important fact to study because some facts could have a direct influence in future years and not at the same time that they occur. 
+On the other hand, another type of correlation will be extracted parallel. This one consists of studying the relationship between variable values of a time frame with GDP values of a different time frame. We consider that it in an important fact to study because some facts could have a direct influence in future years and not at the same time that they occur. 
