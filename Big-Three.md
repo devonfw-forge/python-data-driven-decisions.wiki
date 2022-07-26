@@ -113,7 +113,7 @@ After doing our second demo we have noticed that we aren't matching with client 
 
 The first thing we have done is to rework the normalization step taking into account new items: 
 
-- Removing indicators of each country which haven't showed a 70% or more of total values, so we have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
+- Removing indicators of each country which have over 308 missing values (20%), because the absence of data creates an unreliable source. We have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
 
 - As we had done, then we apply the IQR theory to delete outliers.
 
