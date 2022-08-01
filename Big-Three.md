@@ -111,7 +111,41 @@ At this point, we prepared a presentation for the second demo, that is available
 ## **SEVENTH WEEK: Monday 18th July to Friday 22th July.**
 After doing our second demo we have noticed that we aren't matching with client expectations. Thus, during this week we have focused our work in redirecting the work done during last weeks, trying to tailor with the project scope.
 
-The first thing we have done is to rework the normalization step taking into account new items: 
+The first thing we have done is to rework the integration process taking into account new items: 
+- Now, we haven't filtered the indicators list according to our thinks. There were some variables which show same results with different units, so what we have done consist of selecting the most reliable unit. For example, in economy topic's case, we have decided to work with these units expressed in $. 
+- Once this filter has been applied, we have created a new distribution for our indicators. All indicators have been classified with an Area:
+-A&D (alcoholism and drugs)
+-Agriculture
+-Demography
+-Economy
+-Education
+-Exports
+-Environment
+-Employment
+-Equality
+-Exports
+-Health
+-Imports
+-Industry
+-Internet
+-Logistic
+-Migration
+-Military
+-Mortality
+-Principal
+-R&D (research and development)
+-Social
+-Taxes
+-Time efficiency
+-Weather
+
+A Category:
+-Primary: the most representative ones.
+-Secondary: complementary to the primaries.
+
+This classification will allow us to better extract conclusions about relationships.
+
+We have changed some normalization steps too: 
 
 - Removing indicators of each country which have over 308 missing values (20%), because the absence of data creates an unreliable source. We have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
 
@@ -125,4 +159,4 @@ After this new normalization process, we have worked on correlation study step. 
 
 Then, with these indicators will be computed the rolling correlation. This tool allows us to study the tendency of high correlation values, to extract clearer conclusions. https://www.geeksforgeeks.org/how-to-calculate-rolling-correlation-in-python/
 
-On the other hand, another type of correlation will be extracted parallel. This one consists of studying the relationship between variable values of a time frame with GDP values of a different time frame. We consider that it in an important fact to study because some facts could have a direct influence in future years and not at the same time that they occur. 
+On the other hand, another type of correlation will be extracted parallel. This one consists of studying the relationship between variable values of a time frame with GDP values of a different time frame. We consider that it in an important fact to study because some indicators could have a direct influence in future years and not at the same time that they occur. 
