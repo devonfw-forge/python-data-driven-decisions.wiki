@@ -114,32 +114,58 @@ After doing our second demo we have noticed that we aren't matching with client 
 The first thing we have done is to rework the integration process taking into account new items: 
 - Now, we haven't filtered the indicators list according to our thinks. There were some variables which show same results with different units, so what we have done consist of selecting the most reliable unit. For example, in economy topic's case, we have decided to work with these units expressed in $. 
 - Once this filter has been applied, we have created a new distribution for our indicators. All indicators have been classified with an Area:
+
 -A&D (alcoholism and drugs)
+
 -Agriculture
+
 -Demography
+
 -Economy
+
 -Education
+
 -Exports
+
 -Environment
+
 -Employment
+
 -Equality
+
 -Exports
+
 -Health
+
 -Imports
+
 -Industry
+
 -Internet
+
 -Logistic
+
 -Migration
+
 -Military
+
 -Mortality
+
 -Principal
+
 -R&D (research and development)
+
 -Social
+
 -Taxes
+
 -Time efficiency
+
 -Weather
+
 A Category:
 -Primary: the most representative ones.
+
 -Secondary: complementary to the primaries.
 
 This classification will allow us to better extract conclusions about relationships.
