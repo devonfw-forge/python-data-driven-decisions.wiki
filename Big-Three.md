@@ -189,7 +189,7 @@ On the other hand, another type of correlation will be extracted parallel. This 
 ## **EIGHTH WEEK: Monday 25th July to Friday 29th July.**
 During this week we have worked in changes explained just on week before. Firstly, all correlation computations have been done successfully. So, we can extract conclusions of which are the most important indicators, the correlation type, how many times they appear (in which countries of total country list) and which is the adequately time period of this correlation (it can be a direct correlation or being displaced on time). To study the displacements in time we have work with a time range based on Fibonacci Serie, which computes values between 1,2,3,5,8,13,21 years. 
 
-Moreover, the correlation between a primary indicator and the GDP of a country will be checked with the correlation of secondary indicators of this primary one and same GDP. If the rule is fulfilled by the 80% of secondary variables, we can firmly affirm that exist a relationship.
+Moreover, the correlation between a primary indicator and the GDP of a country will be checked with the correlation of the secondary indicators of the Area selected and same GDP. If the rule is fulfilled by the 80% of secondary variables, we can firmly affirm that exists a relationship.
 
 After that, we have focused our work on create widgets to show results. As we had a presentation on Friday we only have drawn a small set to show some results.
 
