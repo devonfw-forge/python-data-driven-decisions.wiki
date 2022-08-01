@@ -185,3 +185,15 @@ After this new normalization process, we have worked on correlation study step. 
 Then, with these indicators will be computed the rolling correlation. This tool allows us to study the tendency of high correlation values, to extract clearer conclusions. https://www.geeksforgeeks.org/how-to-calculate-rolling-correlation-in-python/
 
 On the other hand, another type of correlation will be extracted parallel. This one consists of studying the relationship between variable values of a time frame with GDP values of a different time frame. We consider that it in an important fact to study because some indicators could have a direct influence in future years and not at the same time that they occur. 
+
+## **EIGHTH WEEK: Monday 25th July to Friday 29th July.**
+During this week we have worked in changes explained just on week before. Firstly, all correlation computations have been done successfully. So, we can extract conclusions of which are the most important indicators, the correlation type, how many times they appear (in which countries of total country list) and which is the adequately time period of this correlation (it can be a direct correlation or being displaced on time). To study the displacements in time we have work with a time range based on Fibonacci Serie, which computes values between 1,2,3,5,8,13,21 years. 
+
+Moreover, the correlation between a primary indicator and the GDP of a country will be checked with the correlation of secondary indicators of this primary one and same GDP. If the rule is fulfilled by the 80% of secondary variables, we can firmly affirm that exist a relationship.
+
+After that, we have focused our work on create widgets to show results. As we had a presentation on Friday we only have drawn a small set to show some results.
+
+Finally, we have updated our Data Flow implementing all new changes:
+![image](https://user-images.githubusercontent.com/107245623/182125207-e131d676-1c61-4afe-8668-c184d7d420d3.png)
+
+
