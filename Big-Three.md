@@ -112,7 +112,7 @@ At this point, we prepared a presentation for the second demo, that is available
 After doing our second demo we have noticed that we aren't matching with client expectations. Thus, during this week we have focused our work in redirecting the work done during last weeks, trying to tailor with the project scope.
 
 The first thing we have done is to rework the integration process taking into account new items: 
-- Now, we haven't filtered the indicators list according to our thinks. There were some variables which show same results with different units, so what we have done consist of selecting the most reliable unit. For example, in economy topic's case, we have decided to work with these units expressed in $. 
+- Now, we haven't filtered the indicators list according to our thinks. There were some variables which show same results with different units, so what we have done consist of selecting the most reliable unit. For example, in economy topic's case, we have decided to work with those indicators expressed in $. 
 - Once this filter has been applied, we have created a new distribution for our indicators. All indicators have been classified with an Area:
 
 -A&D (alcoholism and drugs)
@@ -163,7 +163,7 @@ The first thing we have done is to rework the integration process taking into ac
 
 -Weather
 
-A Category:
+Ans with a Category:
 -Primary: the most representative ones.
 
 -Secondary: complementary to the primaries.
@@ -172,7 +172,7 @@ This classification will allow us to better extract conclusions about relationsh
 
 We have changed some normalization steps too: 
 
-- Removing indicators of each country which have over 308 missing values (20%), because the absence of data creates an unreliable source. We have reduced our minimum number in this filter. In the same way, if there is a series of 10 consecutive values which aren't showed, this variable will be removed too.
+- Removing indicators of each country which have over 308 missing values (20%), because the absence of data creates an unreliable source. We have reduced our minimum number in this filter. 
 
 - As we had done, then we apply the IQR theory to delete outliers.
 
