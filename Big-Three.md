@@ -138,7 +138,6 @@ The first thing we have done is to rework the integration process taking into ac
 -Taxes
 -Time efficiency
 -Weather
-
 A Category:
 -Primary: the most representative ones.
 -Secondary: complementary to the primaries.
