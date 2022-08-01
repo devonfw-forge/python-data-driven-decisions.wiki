@@ -196,4 +196,4 @@ After that, we have focused our work on create widgets to show results. As we ha
 Finally, we have updated our Data Flow implementing all new changes:
 ![image](https://user-images.githubusercontent.com/107245623/182125207-e131d676-1c61-4afe-8668-c184d7d420d3.png)
 
-## **LAST WEEK: Monday 1st June to Friday 5th June.**
+## **LAST WEEK: Monday 1st August to Friday 5th August.**
