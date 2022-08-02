@@ -189,7 +189,7 @@ On the other hand, another type of correlation will be extracted parallel. This 
 ## **EIGHTH WEEK: Monday 25th July to Friday 29th July.**
 During this week we have worked in changes explained just on week before. Firstly, all correlation computations have been done successfully. So, we can extract conclusions of which are the most important indicators, the correlation type, how many times they appear (in which countries of total country list) and which is the adequately time period of this correlation (it can be a direct correlation or being displaced on time). To study the displacements in time we have work with a time range based on Fibonacci Serie, which computes values between 1,2,3,5,8,13,21 years. 
 
-It assumed that the correlation in the primary indicators can be caused by randomness, however if this correlation also appears in at least the 80% of secondary indicators (Pareto's rule), we can suppose that there is no randomness affecting each group." This hypothesis can be used in a global level, all the countries, or in the different regions.
+It assumed that the correlation in the primary indicators can be caused by randomness, however if this correlation also appears in the secondary indicators for at least 80% of the countries that appears in the primaries,(Pareto's rule), we can suppose that there is no randomness affecting each group. Furthermore, the first assumption has to happen in 80% of the secondary indicators to avoid any fortuity.
 
 After that, we have focused our work on create widgets to show results. As we had a presentation on Friday we only have drawn a small set to show some results.
 
@@ -201,7 +201,7 @@ During the last week we have worked on final details to show our client the best
 
 - Update the final Data Flow version.
 
-![image](https://user-images.githubusercontent.com/107245623/182312353-33448325-c5c6-47cc-9705-a451078a5b7f.png)
+![image](https://user-images.githubusercontent.com/107245623/182318945-d2e79fd8-3aa2-4c8e-a4ea-adfdee99a862.png)
 
 - To write the complete markdown code, including graphs explanation of 6 examples. So, we have selected a pair of examples each one to describe which is the way of interpret results. 
 
