@@ -201,7 +201,7 @@ During the last week we have worked on final details to show our client the best
 
 - Update the final Data Flow version.
 
-![image](https://user-images.githubusercontent.com/107245623/182312010-ca0a7763-9a1a-42d1-a53b-51a3029996c2.png)
+![image](https://user-images.githubusercontent.com/107245623/182312353-33448325-c5c6-47cc-9705-a451078a5b7f.png)
 
 - To write the complete markdown code, including graphs explanation of 6 examples. So, we have selected a pair of examples each one to describe which is the way of interpret results. 
 
