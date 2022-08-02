@@ -189,7 +189,7 @@ On the other hand, another type of correlation will be extracted parallel. This 
 ## **EIGHTH WEEK: Monday 25th July to Friday 29th July.**
 During this week we have worked in changes explained just on week before. Firstly, all correlation computations have been done successfully. So, we can extract conclusions of which are the most important indicators, the correlation type, how many times they appear (in which countries of total country list) and which is the adequately time period of this correlation (it can be a direct correlation or being displaced on time). To study the displacements in time we have work with a time range based on Fibonacci Serie, which computes values between 1,2,3,5,8,13,21 years. 
 
-Moreover, the correlation between a primary indicator and the GDP of a country will be checked with the correlation of the secondary indicators of the Area selected and same GDP. If the rule is fulfilled by the 80% of secondary variables, we can firmly affirm that exists a relationship.
+It assumed that the correlation in the primary indicators can be caused by randomness, however if this correlation also appears in the secondary indicators for at least 80% of the countries (Pareto's rule), that appears in the primaries, we can suppose that there is no randomness affecting each group." This hypothesis can be used in a global level, all the countries, or in the different regions.
 
 After that, we have focused our work on create widgets to show results. As we had a presentation on Friday we only have drawn a small set to show some results.
 
@@ -197,3 +197,13 @@ Finally, we have updated our Data Flow implementing all new changes:
 ![image](https://user-images.githubusercontent.com/107245623/182125207-e131d676-1c61-4afe-8668-c184d7d420d3.png)
 
 ## **LAST WEEK: Monday 1st August to Friday 5th August.**
+During the last week we have worked on final details to show our client the best version of our work. The actions taken have been:
+
+- Update the final Data Flow version.
+
+![image](https://user-images.githubusercontent.com/107245623/182312010-ca0a7763-9a1a-42d1-a53b-51a3029996c2.png)
+
+- To write the complete markdown code, including graphs explanation of 6 examples. So, we have selected a pair of examples each one to describe which is the way of interpret results. 
+
+- To update the GitHub dividing the whole notebook into steps ones.
+
