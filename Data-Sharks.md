@@ -49,3 +49,19 @@ We also made a few tests with some clustering algorithms so we could group the c
 This week, we started to work with widgets that would provide a more interactive and visual way of representing the information we were obtaining from our study, such as showing the most correlated indicators based on a threshold the user could set of what they consider a significative correlation value.
 
 On the other hand, we coded an aggregation algorithm that allowed us to infer the values of whole regions or even the world, based on a summatory of the absolute indicators and a weighted average for the relative ones. We decided to use the population of each country as the weight for this average, but any other absolute indicator, such as the GDP, can also be used with a simple modification to the code.
+
+# SIXTH WEEK: 26 July to 2 August
+
+The last week before the demo has been loaded with work, from generating new methods of representing the data to discovering bugs in the code that needed to be solved. After arriving to the conclusion that the aggregation by population was not a good hypothesis we ended up programming a simpler approach, by median. Developing all this features allowed us to give a final answer in the Demo of which indicators are the most correlated with the GDP.
+
+The days before we ensured that the demo presentation was up to the expectations, not repeating the same flaws we did in the first one, this time with a more formal approach and showing a lot of results.
+
+# SEVENTH WEEK: 2 August to 9 August
+
+Having a great demo the week before we started this one with motivation. In this period the clustering was started and giving a lot of troubles due to the fact that it was our first time experimenting with it. At first, there were problems deciding which algorithm should we choose for the dimension reduction and which for the clustering, in the end t-SNE and Affinity Propagation were the election.
+
+The results of the clustering were not quite promising, a lot of groups that didn't had meaning were generated and this was caused by having too many indicators grouped together. For this reason we classified them in 3 groups: equality, socio-demographics and economics. This perspective allowed to have a better clustering which was far more logical than the outcomes we had before.
+
+# EIGHT WEEK: 9 August to 16 August
+
+
