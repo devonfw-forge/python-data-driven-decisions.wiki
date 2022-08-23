@@ -64,4 +64,10 @@ The results of the clustering were not quite promising, a lot of groups that did
 
 # EIGHT WEEK: 9 August to 16 August
 
+We added more indicators in the database to have more results, this task took some time because a lot of the dataframes had a lot of holes. In the eight week we optimized the clustering notebook to have a cleaner look  and easier way to change the parameters.
 
+We started the time series tasks with a lot of difficulties, at first we had problems deciding what we really needed and where we were heading. After receiving some guidance of our mentor, we started and intense week of programming, this has been the hardest task we have been assigned to. We made some calls along the sprint to consult Luis and check if we were in the right direction or we were lost.
+
+# NINTH WEEK: 16 August to 23 August
+
+After some more struggles with the time series task we ended up finishing it. The main blocking points in this section have been interacting in a more complex way with widgets and preparing the databases to be read. At first we thought that this task would be easier, although, having to prepare the display tables and all the stylers has been really difficult. There are some details left to polish before the demo, but we are very near to finish all the task in the assigned time.
