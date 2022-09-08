@@ -71,3 +71,11 @@ We started the time series tasks with a lot of difficulties, at first we had pro
 # NINTH WEEK: 16 August to 23 August
 
 After some more struggles with the time series task we ended up finishing it. The main blocking points in this section have been interacting in a more complex way with widgets and preparing the databases to be read. At first we thought that this task would be easier, although, having to prepare the display tables and all the stylers has been really difficult. There are some details left to polish before the demo, but we are very near to finish all the task in the assigned time.
+
+# TENTH WEEK: 23 August to 30 August
+
+The end of the project is getting closer and we have been polishing all the code. The dashboard is being started and we are having a difficult time deciding what technology to use to display all the data. We have spent some days searching for a solution. This week we also prepared for a second demo   of the month.
+
+# ELEVENTH WEEK: 30 August to 12 August
+
+This is the last entry of the diary. The dashboard has been a difficult task, because it had a lot problems and bugs to solve. Moreover, in parallel we have been watching some tutorials of Spark to at least have an idea of the possibilities that it opens, as it is really necessary when you use bigger dataframes. Approaching the final demo  we are giving the final touches to the dashboard and preparing all to show the best of it.
